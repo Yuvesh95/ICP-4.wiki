@@ -42,7 +42,7 @@ Class Id : 14
 ![](https://github.com/Yuvesh95/ICP-4/blob/master/documentation/internet.PNG)
 
 10)Invalid password error
-![]https://github.com/Yuvesh95/ICP-4/blob/master/documentation/invaild%20password.PNG)
+![](https://github.com/Yuvesh95/ICP-4/blob/master/documentation/invaild%20password.PNG)
 
 11)testing
 ![](https://github.com/Yuvesh95/ICP-4/blob/master/documentation/testing.PNG)
